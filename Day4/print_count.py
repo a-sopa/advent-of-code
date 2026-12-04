@@ -26,3 +26,11 @@ for line in lines:
 
 print(total)
 
+#Part2
+giant_barcode = ""
+for line in lines:
+    giant_barcode += line
+
+total_giant = min_instructions(giant_barcode)
+
+print(total_giant)
